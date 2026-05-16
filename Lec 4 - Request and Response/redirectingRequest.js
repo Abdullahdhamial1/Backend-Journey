@@ -25,7 +25,7 @@ const server = http.createServer((req, res) => {
         res.write('</body>');
         res.write('</html>');
         return res.end();
-    } else if (req.method = 'POST' &&
+    } else if (req.method === 'POST' &&
         req.url.toLowerCase() === '/submit-details') {
         fs.writeFileSync('user.txt', 'Abdullah Liaqat');
         res.statusCode = 302;
